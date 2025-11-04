@@ -1,0 +1,1 @@
+Write a weekly exec summary from BigQuery metrics with 3 concrete next steps and owners.

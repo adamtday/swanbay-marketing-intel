@@ -1,0 +1,133 @@
+{
+  "tables": {
+    "campspot_reservations": {
+      "pk": [
+        "reservation_id"
+      ],
+      "partition": "stay_date",
+      "cluster": [
+        "unit_type",
+        "channel"
+      ],
+      "fields": {
+        "reservation_id": "STRING",
+        "stay_date": "DATE",
+        "booked_nights": "INT64",
+        "unit_type": "STRING",
+        "channel": "STRING",
+        "revenue": "NUMERIC",
+        "adr": "NUMERIC",
+        "updated_at": "TIMESTAMP",
+        "created_at": "TIMESTAMP"
+      }
+    },
+    "ga4_pages": {
+      "pk": [
+        "date",
+        "page_path"
+      ],
+      "partition": "date",
+      "cluster": [
+        "page_path"
+      ],
+      "fields": {
+        "date": "DATE",
+        "page_path": "STRING",
+        "sessions": "INT64",
+        "users": "INT64",
+        "conversions": "INT64",
+        "revenue": "NUMERIC"
+      }
+    },
+    "gsc_queries": {
+      "pk": [
+        "date",
+        "page_path",
+        "query"
+      ],
+      "partition": "date",
+      "cluster": [
+        "page_path"
+      ],
+      "fields": {
+        "date": "DATE",
+        "page_path": "STRING",
+        "query": "STRING",
+        "clicks": "INT64",
+        "impressions": "INT64",
+        "ctr": "NUMERIC",
+        "position": "NUMERIC"
+      }
+    },
+    "ads_performance": {
+      "pk": [
+        "date",
+        "campaign",
+        "ad_group",
+        "keyword"
+      ],
+      "partition": "date",
+      "cluster": [
+        "campaign",
+        "ad_group"
+      ],
+      "fields": {
+        "date": "DATE",
+        "campaign": "STRING",
+        "ad_group": "STRING",
+        "keyword": "STRING",
+        "match_type": "STRING",
+        "clicks": "INT64",
+        "impressions": "INT64",
+        "ctr": "NUMERIC",
+        "cpc": "NUMERIC",
+        "cost": "NUMERIC",
+        "conv": "NUMERIC",
+        "conv_value": "NUMERIC",
+        "roas": "NUMERIC"
+      }
+    },
+    "ahrefs_keywords": {
+      "pk": [
+        "keyword"
+      ],
+      "partition": null,
+      "cluster": [
+        "keyword"
+      ],
+      "fields": {
+        "keyword": "STRING",
+        "kd": "NUMERIC",
+        "volume": "INT64",
+        "cpc": "NUMERIC",
+        "parent_topic": "STRING",
+        "top_competitors": "STRING",
+        "our_rank": "INT64",
+        "url": "STRING",
+        "pulled_at": "TIMESTAMP"
+      }
+    },
+    "landing_pages": {
+      "pk": [
+        "slug"
+      ],
+      "partition": null,
+      "cluster": [
+        "offer_type",
+        "region"
+      ],
+      "fields": {
+        "slug": "STRING",
+        "title": "STRING",
+        "status": "STRING",
+        "offer_type": "STRING",
+        "region": "STRING",
+        "start_date": "DATE",
+        "end_date": "DATE",
+        "target_keywords": "STRING",
+        "page_url": "STRING",
+        "updated_at": "TIMESTAMP"
+      }
+    }
+  }
+}

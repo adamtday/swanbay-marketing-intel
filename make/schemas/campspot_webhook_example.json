@@ -1,0 +1,15 @@
+{
+  "rows": [
+    {
+      "reservation_id": "ABC123",
+      "stay_date": "2025-05-01",
+      "nights": 3,
+      "unit_type": "rv",
+      "channel": "direct",
+      "revenue": 325.0,
+      "adr": 108.33,
+      "updated_at": "2025-05-01T12:00:00Z",
+      "created_at": "2025-04-28T17:00:00Z"
+    }
+  ]
+}

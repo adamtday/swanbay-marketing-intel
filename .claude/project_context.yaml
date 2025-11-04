@@ -1,0 +1,10 @@
+index_paths:
+  - docs
+  - sql
+  - prompts
+  - make
+  - infra
+instructions: |
+  This repo defines the Marketing Intelligence Engine for Swan Bay Resort.
+  When asked to generate or change logic, edit files in-place and keep docs in sync.
+  Prefer SQL in /sql, scenarios in /make, and prompts in /prompts.
